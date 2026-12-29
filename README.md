@@ -28,10 +28,6 @@ Textures only. No flight model, avionics or script changes.
 | ![Center display](https://github.com/user-attachments/assets/545a15b8-7ca9-40e0-aa2e-b75c69dcc843) | ![Right MFD](https://github.com/user-attachments/assets/0186ce15-c459-4078-a59b-03c32a614c68) |
 | ![Gauges](https://github.com/user-attachments/assets/ddbd1a94-4783-4345-8243-086a8bce8201) | ![HUD](https://github.com/user-attachments/assets/5d46d8a4-335a-43c0-b78f-24c994b39faf) |
 
-## Download
-
-**[Download from Google Drive](https://drive.google.com/file/d/1Z4cAOwDnD3mwjSXt9TmDRUJYKGHX1knc/view?usp=sharing)**
-
 ## Requirements
 
 - DCS World with the F-16C
