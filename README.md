@@ -4,7 +4,7 @@
 
 Worn cockpit textures for DCS World. A jet that has been on the flight line for years, not fresh from the factory. Works with the DCS F-16C and the PoBIT F-16V.
 
-![DCS F-16C cockpit](https://github.com/user-attachments/assets/0b652e9b-2986-420e-ab09-c77562ad36d3)
+![Instrument panel](https://github.com/user-attachments/assets/bca1b61c-6abf-4d67-a438-e6ae49ea5786)
 
 ## What is changed
 
@@ -21,11 +21,12 @@ Textures only. No flight model, avionics or script changes.
 
 | | |
 |---|---|
-| ![PoBIT F-16V cockpit](https://github.com/user-attachments/assets/5eb6b462-4619-4d57-849a-e96e3f68b281) | ![Instrument panel](https://github.com/user-attachments/assets/1dfb8894-c0fd-4e4d-bd87-1d2973bf7e61) |
-| ![Left console](https://github.com/user-attachments/assets/17be6f77-5d0d-4d36-95e3-6cd7cbfc8132) | ![Right console](https://github.com/user-attachments/assets/8ed6bd36-722e-4c15-93dc-99ed3c21566b) |
-| ![Throttle](https://github.com/user-attachments/assets/8b0f7b83-d75f-446c-a28c-84108c5924a8) | ![Knobs and switches](https://github.com/user-attachments/assets/635ad2de-e624-4d08-9cf8-ddf9114fa65a) |
-
-![ICP](https://github.com/user-attachments/assets/80c0c4c5-9341-4b41-9920-ce0518a2711a)
+| ![Throttle](https://github.com/user-attachments/assets/fb33cd08-8830-47c1-9280-22af51cb2d46) | ![Left console](https://github.com/user-attachments/assets/845a4686-e477-4ce3-823f-5d429ee2b455) |
+| ![Right console](https://github.com/user-attachments/assets/f3dbb635-184e-407b-8237-fd9f9fdf1601) | ![Right console panels](https://github.com/user-attachments/assets/dc7897ac-eefa-48c1-a121-1d31eb0f53de) |
+| ![ICP](https://github.com/user-attachments/assets/84c4b6b7-ea44-4e10-9041-21e111f11659) | ![Countermeasures display](https://github.com/user-attachments/assets/377f103b-3381-460c-872d-2eadb777c8a6) |
+| ![Left panel](https://github.com/user-attachments/assets/2ed7fdb0-6a8e-4f31-ab96-f1a3758b02b0) | ![Left MFD](https://github.com/user-attachments/assets/411c02b9-54ab-4b41-b377-750fa7a6d982) |
+| ![Center display](https://github.com/user-attachments/assets/545a15b8-7ca9-40e0-aa2e-b75c69dcc843) | ![Right MFD](https://github.com/user-attachments/assets/0186ce15-c459-4078-a59b-03c32a614c68) |
+| ![Gauges](https://github.com/user-attachments/assets/ddbd1a94-4783-4345-8243-086a8bce8201) | ![HUD](https://github.com/user-attachments/assets/5d46d8a4-335a-43c0-b78f-24c994b39faf) |
 
 ## Download
 
