@@ -1,11 +1,10 @@
-
 **[Join Echo's Falcon Works Discord](https://discord.com/invite/Rv9mefpuxU)**
 
 # Line Jet - Weathered F-16C Cockpit
 
 Worn cockpit textures for DCS World. A jet that has been on the flight line for years, not fresh from the factory. Works with the DCS F-16C and the PoBIT F-16V.
 
-![DCS F-16C cockpit](images/f16c.jpg)
+![DCS F-16C cockpit](https://github.com/user-attachments/assets/0b652e9b-2986-420e-ab09-c77562ad36d3)
 
 ## What is changed
 
@@ -22,11 +21,11 @@ Textures only. No flight model, avionics or script changes.
 
 | | |
 |---|---|
-| ![PoBIT F-16V cockpit](images/f16v.jpg) | ![Instrument panel](images/instrument-panel.jpg) |
-| ![Left console](images/left-console.jpg) | ![Right console](images/right-console.jpg) |
-| ![Throttle](images/throttle.jpg) | ![Knobs and switches](images/knobs.jpg) |
+| ![PoBIT F-16V cockpit](https://github.com/user-attachments/assets/5eb6b462-4619-4d57-849a-e96e3f68b281) | ![Instrument panel](https://github.com/user-attachments/assets/1dfb8894-c0fd-4e4d-bd87-1d2973bf7e61) |
+| ![Left console](https://github.com/user-attachments/assets/17be6f77-5d0d-4d36-95e3-6cd7cbfc8132) | ![Right console](https://github.com/user-attachments/assets/8ed6bd36-722e-4c15-93dc-99ed3c21566b) |
+| ![Throttle](https://github.com/user-attachments/assets/8b0f7b83-d75f-446c-a28c-84108c5924a8) | ![Knobs and switches](https://github.com/user-attachments/assets/635ad2de-e624-4d08-9cf8-ddf9114fa65a) |
 
-![ICP](images/icp.jpg)
+![ICP](https://github.com/user-attachments/assets/80c0c4c5-9341-4b41-9920-ce0518a2711a)
 
 ## Download
 
